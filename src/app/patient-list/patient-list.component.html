@@ -1,0 +1,29 @@
+<div class="patient-list-container">
+    <h2>Patient List</h2>
+    <table *ngIf="patients.length > 0; else noPatients">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let patient of patients">
+                <td>{{ patient.id }}</td>
+                <td>{{ patient.name }}</td>
+                <td>{{ patient.age }}</td>
+                <td>{{ patient.gender }}</td>
+                <td>
+                    <button [routerLink]="['/consultations/schedule', patient.id]">Schedule Consultation</button>
+                    <button [routerLink]="['/consultations/patient', patient.id]">View Consultations</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <ng-template #noPatients>
+        <p>No patients found.</p>
+    </ng-template>
+</div>

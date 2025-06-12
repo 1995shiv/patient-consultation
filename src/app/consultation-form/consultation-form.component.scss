@@ -1,0 +1,51 @@
+.consultation-form-container {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  max-width: 500px;
+  margin: 20px auto;
+  background-color: #f9f9f9;
+}
+
+.consultation-form-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.consultation-form-container .form-group {
+  margin-bottom: 15px;
+}
+
+.consultation-form-container label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+.consultation-form-container input[type="date"],
+.consultation-form-container input[type="text"],
+.consultation-form-container textarea,
+.consultation-form-container select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.consultation-form-container button[type="submit"] {
+  background-color: #28a745;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+}
+
+.consultation-form-container button[type="submit"]:hover {
+  background-color: #218838;
+}

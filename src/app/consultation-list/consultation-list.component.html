@@ -1,0 +1,17 @@
+<div class="consultation-list-container">
+    <h2>Consultations</h2>
+    <div *ngIf="consultations.length > 0; else noConsultations">
+        <div *ngFor="let consultation of consultations" class="consultation-item">
+            <h3>Consultation on {{ consultation.date | date:'mediumDate' }}</h3>
+            <p><strong>Status:</strong> {{ consultation.status }}</p>
+            <p><strong>Notes:</strong> {{ consultation.notes }}</p>
+            <p *ngIf="consultation.attachments">
+                <strong>Attachments:</strong>
+                <a href="https://localhost:7192{{ consultation.attachments }}" target="_blank">View Attachment</a>
+            </p>
+        </div>
+    </div>
+    <ng-template #noConsultations>
+        <p>No consultations found for this patient.</p>
+    </ng-template>
+</div>
