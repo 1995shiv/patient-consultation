@@ -1,0 +1,15 @@
+/workspace/NetworkDisconnection/bin/Debug/net8.0/NetworkDisconnection
+/workspace/NetworkDisconnection/bin/Debug/net8.0/NetworkDisconnection.deps.json
+/workspace/NetworkDisconnection/bin/Debug/net8.0/NetworkDisconnection.runtimeconfig.json
+/workspace/NetworkDisconnection/bin/Debug/net8.0/NetworkDisconnection.dll
+/workspace/NetworkDisconnection/bin/Debug/net8.0/NetworkDisconnection.pdb
+/workspace/NetworkDisconnection/obj/Debug/net8.0/NetworkDisconnection.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/NetworkDisconnection/obj/Debug/net8.0/NetworkDisconnection.AssemblyInfoInputs.cache
+/workspace/NetworkDisconnection/obj/Debug/net8.0/NetworkDisconnection.AssemblyInfo.cs
+/workspace/NetworkDisconnection/obj/Debug/net8.0/NetworkDisconnection.csproj.CoreCompileInputs.cache
+/workspace/NetworkDisconnection/obj/Debug/net8.0/NetworkDisconnection.sourcelink.json
+/workspace/NetworkDisconnection/obj/Debug/net8.0/NetworkDisconnection.dll
+/workspace/NetworkDisconnection/obj/Debug/net8.0/refint/NetworkDisconnection.dll
+/workspace/NetworkDisconnection/obj/Debug/net8.0/NetworkDisconnection.pdb
+/workspace/NetworkDisconnection/obj/Debug/net8.0/NetworkDisconnection.genruntimeconfig.cache
+/workspace/NetworkDisconnection/obj/Debug/net8.0/ref/NetworkDisconnection.dll
